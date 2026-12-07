@@ -1,5 +1,7 @@
 # Kanban Graph for Hermes
 
+![Kanban Graph](docs/assets/cover.png)
+
 A live, read-only dependency graph of your [Hermes](https://github.com/NousResearch/hermes-agent)
 kanban boards, inside Hermes Desktop.
 
